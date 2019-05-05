@@ -98,7 +98,7 @@ Content-Type : application/json
 {
     "status": 200,
     "message": "로그인 성공",
-    "data": null
+    "data": 9
 }
 ```
 
