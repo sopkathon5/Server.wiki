@@ -103,3 +103,32 @@ Content-Type : application/json
 ```
 
 #### 
+
+## 포인트 조회
+
+| 메소드 | 경로                  | 설명        |
+| ------ | --------------------- | ----------- |
+| GET    | /user/point/{userIdx} | 포인트 조회 |
+
+
+
+### 요청헤더
+
+```http
+Content-Type : application/json
+```
+
+
+
+### 응답 바디
+
+#### 조회 성공
+
+```json
+{
+    "status": 200,
+    "message": "포인트 조회 성공",
+    "data": 5
+}
+```
+
