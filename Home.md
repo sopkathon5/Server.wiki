@@ -1,9 +1,9 @@
-# 추억팔이 Service
+# 라떼는 Service
 
 ***
-### 추억팔이 Service [URI](https://github.com/sopkathon5/Server/wiki/URI)
+### 라떼는 Service [URI](https://github.com/sopkathon5/Server/wiki/URI)
 ***
-### 추억팔이 Service API
+### 라떼는 Service API
 
   * [User](https://github.com/sopkathon5/Server/wiki/User)
 
